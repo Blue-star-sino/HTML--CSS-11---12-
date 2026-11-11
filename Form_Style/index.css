@@ -1,0 +1,126 @@
+body{
+    background-image: url(https://i.pinimg.com/736x/8f/95/fa/8f95fa618a6f8179d025640855be2e55.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.form{
+    background-color:rgba(191, 187, 188, 0.392);
+    width: 400px;
+    margin: 50px auto;
+    border: 2px solid rgb(45, 33, 33);
+    border-radius: 10px;
+    padding: 50px;
+}
+.login-text{
+    text-align: center;
+    font-size: 40px;
+    color: rgba(62, 10, 10, 0.785);
+    
+}
+.sub-title{
+    text-align: center;
+    color: rgb(68, 66, 63);
+}
+.label-input{
+    color: rgb(174, 174, 182);
+    font-size: 20px;
+
+}
+.input-form{
+    width: 98%;
+    padding: 5px;
+    border: none;
+    border-radius: 15px;
+    background-color: rgba(243, 233, 233, 0.678);
+    color: rgb(54, 54, 17);
+    font-size: 20px;
+    box-shadow: 2px 2px 8px 2px rgb(32, 30, 30);
+    
+}
+.input-form:hover{
+   background-color: rgb(236, 236, 240);
+   border: 2px solid blue;
+}
+
+.input-form::placeholder{
+    color: red;
+}
+.remember{
+    display: flex;
+    justify-content: space-between;
+    
+}
+.remember a{
+    color: pink;
+}
+.remember span{
+    font-size: 15px;
+}
+.text-or{
+    color: rgb(218, 218, 235);
+    text-align: center;
+    padding: 10px;
+}
+.btn-google{
+    display: flex;
+    object-fit: cover;
+    border-radius: 40px;
+    border: none;
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+    padding: 12px;
+
+}
+.btn-google span{
+    font-size: 20px;
+    color: blue;
+    text-align: center;
+    font-weight: bold;
+
+}
+.google-logo{
+    width: 25px;
+}
+.btn-google:hover{
+    background-color: rgb(104, 142, 104);
+}
+.btn-login{
+    font-weight: bold;
+    color: blue;
+    width: 100%;
+    margin-top: 10px;
+    padding: 12px;
+    border-radius: 40px;
+    font-size: 20px;
+    border: none;
+    background-color: rgb(104, 205, 109);
+}
+.btn-login:hover{
+    background-color: pink;
+}
+
+/* .btn{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 30px;
+}    
+.btn-login{
+    width: 150px;
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: bold;
+   
+}
+.btn-clear{
+    width: 150px;
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: bold;  
+} */

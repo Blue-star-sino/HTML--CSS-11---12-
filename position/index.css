@@ -1,0 +1,39 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{
+    height: 1000px;
+}
+.navbar{
+    width: 100%;
+    background-color: blue;
+    padding: 10px;
+    position: fixed;
+    z-index: 50;
+    /* height: 70px; */
+}
+.hero{
+    padding: 20px;
+    width: 100%;
+    position: sticky;
+    background-color: red;
+    height: 200px;
+    top: 10px;
+}
+.container{
+    background-color: yellow;
+    width: 100%;
+    overflow: hidden;
+}
+.card{
+    width: 50%;
+    height: 100%;
+}
+.card img{
+    width: 50%;
+    margin-top: 20px;
+    padding: 10px;
+    border-radius:20px;
+}

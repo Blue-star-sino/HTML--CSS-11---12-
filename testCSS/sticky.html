@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sticky Example</title>
+<style>
+  body {
+    margin: 0;
+    font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    background: #f0f2f5;
+  }
+
+  .header {
+    height: 200px;
+    background: #1877f2;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+  }
+
+  /* Tab bar ជាប់ខាងលើពេល scroll */
+  .foot {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    background: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+  }
+
+  .foot a {
+    padding: 20px 24px;
+    text-decoration: none;
+    color: #65676b;
+    font-weight: 600;
+    border-bottom: 3px solid transparent;
+  }
+
+  .foot a:hover {
+    background: #f0f2f5;
+  }
+
+  .foot a.active {
+    color: #1877f2;
+    border-bottom-color: #1877f2;
+  }
+
+  .content {
+    height: 1500px;       /* វែង ដើម្បីឱ្យ scroll បាន */
+    padding: 30px;
+  }
+</style>
+</head>
+<body>
+
+  <div class="header">Profile Cover</div>
+
+  <div class="foot">
+    <a href="#" class="active">All</a>
+    <a href="#">About</a>
+    <a href="#">Friends</a>
+    <a href="#">Photos</a>
+    <a href="#">Reels</a>
+  </div>
+
+  <div class="content">
+    <p>Scroll ចុះក្រោម... tab bar នឹងជាប់ខាងលើ។</p>
+  </div>
+
+</body>
+</html>

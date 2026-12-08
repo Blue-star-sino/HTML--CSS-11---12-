@@ -1,0 +1,57 @@
+.container{
+    width: 600px;
+    height: 500px;
+    margin: auto;
+    background-color: rgba(0, 0, 255, 0.255);
+}
+.profile{
+   
+    width: 400px;
+    margin:100px auto;
+    /* margin-top: 40px; */
+    height: 400px;
+    overflow: hidden;
+    /* background-color: red; */
+    padding: 40px;
+}
+.profile p{
+    text-align: center;
+}
+.profile img{
+    width:50%;
+    /* margin: auto; */
+    margin-left: 21%;
+    /* margin-top: 20px; */
+    height: 50%;
+    object-fit: cover;
+    padding: 20px;
+    /* background-color: rgb(30, 30, 28); */
+    border-radius: 50%;
+
+    transition: all 0.5s ease;
+}
+.profile img:hover{
+    transform: scale(1.1);
+}
+.btn{
+    display: flex;
+    gap: 10px;
+}
+
+.btn button{
+    width: 100%;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    background-color: rebeccapurple;
+    color: white;
+    font-size: 20px;
+}
+.btn button:first-child:active{
+    background-color: rgb(248, 248, 250);
+    color: rgb(14, 14, 14);
+}
+.btn button:last-child:active{
+    background-color:red;
+    color: rgb(14, 14, 14);
+}

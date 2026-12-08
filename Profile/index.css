@@ -1,0 +1,307 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 1000px;
+    background-color: rgb(199, 213, 217);
+    font-family:Arial, Helvetica, sans-serif;
+}
+/* ============================ navbar ============================ */
+.navbar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+
+
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(255, 255, 255);
+    height: 65px;
+    
+}
+.nav-left{
+    display: flex;
+    justify-content: space-between;
+    gap: 30%;
+}
+.nav-left-left{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-left: 10px;
+}
+.facebook-logo{
+    font-size: 45px;
+    color: #0866ff;
+}
+.search-box{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    background-color: rgb(246, 246, 251);
+    padding: 10px;
+    border-radius: 25px;
+}
+.search-box i{
+    font-size: 15px;
+    color: #606770;
+}
+.search-box input{
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 15px;
+    
+}
+.img{
+    width: 10px;
+    height: 100px;
+    object-fit: cover;
+}
+.nav-activiti {
+    display: flex;
+    gap: 25px;
+    list-style-type: none;
+    justify-content: center;
+    padding-top: 5px;
+
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.nav-activiti li{
+    font-size: 25px;
+    /* display:flex;    */
+}
+.nav-activiti li a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 60px;
+    width: 100px;
+    border-radius: 10px;
+    color: #6a0dad;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.nav-activiti li a:hover{
+    background-color: #eff2f6;
+    
+}
+.nav-right-icons{
+    display: flex;
+    gap: 10px;
+    list-style-type: none;
+    padding-right: 20px;
+    padding-top: 10px;
+}
+.nav-right-icons li{
+    font-size: 25px;
+    background-color: rgb(233, 224, 226);
+    padding: 10px;
+    border-radius: 50%;
+}
+/* ==================== class head ===================== */
+
+.head{
+    width: 95%;
+    /* height: 510px; */
+    height: 400px;
+    margin: auto;
+    position: relative;
+    overflow: hidden;
+    border-radius: 0 0 10px 10px;
+}
+
+.head-img{
+    width: 80%;
+    height:400px;
+    object-fit: cover;
+    border-radius: 0px 0px 10px 10px;
+    display: block;
+    object-position: center;
+    margin: auto;
+}
+/* .head-img:hover{
+    background-color: rgb(233, 232, 232);
+} */
+.edit-cover{
+    position: absolute;
+    bottom: 20px;
+    right: 17%;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 10px;
+
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+.edit-cover:hover{
+    background-color: rgb(239, 236, 236);
+}
+/* ============== class body ============================ */
+.body{
+
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    padding-top: 30px;
+}
+.profile{
+    position: relative;
+    width: 210px;
+    height: 210px;
+}
+.profile button{
+    position: absolute;
+
+    top: -18%;
+    left: 20%;
+    transform: translateX(-50%);
+    padding: 18px 15px;
+    border: none;
+    border-radius: 25px;
+    font-size: 12px;
+    color: gray;
+
+    cursor: pointer;
+}
+.body-img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    
+}
+.body-description{
+    display: block;
+    justify-content: center;
+    padding-top: 40px;
+}
+.body-description b:hover{
+    text-decoration:underline;
+    cursor: pointer;
+}
+.body-description i{
+    color: blue;
+}
+.body-btn{
+    padding-top: 40px;
+    display: flex;
+    gap: 8px;
+}
+.btn-add-story{
+    width: 100px;
+    height: 30px;
+    background-color: blue;
+    border-radius: 5px;
+    border: none;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+}
+.btn-add-story i{
+    font-weight: bold;
+    border: none;
+    font-size: 1rem;
+    
+}
+.btn-add-story:hover{
+    background-color: rgba(0, 0, 255, 0.621);
+}
+.btn-edit{
+    width: 100px;
+    height: 30px;
+    background-color: rgb(199, 194, 194);
+    border-radius: 5px;
+    border:none;
+    font-weight: bold;
+    cursor: pointer;
+}
+.btn-edit:hover{
+    background-color:rgba(199, 194, 194, 0.599) ;
+}
+.btn-arrow-donw{
+    width: 50px;
+    height: 30px;
+    background-color: rgb(199, 194, 194);
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    cursor: pointer;
+}
+.hr{
+    width: 70%;
+    margin: auto;
+    
+}
+.foot{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: auto;
+    width: 60%;
+    padding: 0 16px;
+    border-top: 1px solid #ddd;
+    box-shadow: 0 2px 2px rgba(0, 0, 0, 0.1);
+   
+}
+.ul-foot{
+    display: flex;
+    gap: 4px;
+    margin: 0;
+    padding: 0;
+    list-style-type: none; 
+}
+
+.ul-foot li{
+    color: rgb(134, 20, 20);
+    display: inline-block;
+    padding: 20px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+
+.ul-foot li:hover {
+    background-color: #f0f0f0;
+    color: black;
+}
+.ul-foot a{
+    text-decoration: none;
+}
+/* .ul-foot a:hover{
+    background-color: rgb(179, 22, 22);
+    width: 100px;
+} */
+.foot-btn-dots{
+    padding: 10px 18px;
+    border-radius: 8px;
+    background-color: rgb(196, 194, 194);
+    border: none;
+}
+.foot-btn-dots:hover{
+    background-color: rgb(136, 128, 128);
+}
+.foot-btn-dots i{
+    font-size: 20px;
+}
+.more-menu {
+    display:block;
+    
+}
+

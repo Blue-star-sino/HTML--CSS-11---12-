@@ -1,0 +1,137 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgba(255, 182, 193, 0.466);
+    height: 1000px;
+}
+.container{
+    position: relative;
+    /* background-color: rgba(255, 192, 203, 0.132); */
+    display: flex;
+    width: auto;
+    height: auto;
+    margin: 50px auto 0;
+    justify-content: center;
+}
+
+.detail-img img{
+    width: 90%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 12px;
+    overflow: hidden;
+    
+}
+.btn-back a{
+    position: absolute;
+    top: 0px;
+    left: 60px;
+    z-index: 1000px;
+
+    /* padding-left: 10px 20px; */
+    background-color: rgb(133, 133, 161);
+    padding: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    color: wheat;
+}
+.btn-back a:hover{
+    background-color: rgb(141, 151, 154);
+}
+
+.detail-desc{
+    line-height: 1.5;
+    /* font-size: 40px; */
+    flex-direction: column;
+    /* gap: 50px; */
+}
+.title{
+    font-size:20px;
+    color: rgb(99, 99, 151);
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.detail-desc h3{
+    font-size: 40px;
+    color: goldenrod;
+    margin-bottom: 20px;
+}
+.rating-stars{
+    font-size: 20px;
+    color: pink;
+    margin-bottom: 20px;
+}
+.price-current{
+    font-size: 30px;
+    font-weight: bold;
+    color: red;
+    margin-bottom: 20px;
+   
+   
+}
+.price-old{
+    font-size: 20px;
+    color: lightblue;
+    font-weight: bold;
+    text-decoration: line-through;
+     margin-bottom: 20px;
+}
+.description{
+    font-size: 30px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 20px;
+}
+.footer{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 10px;
+}
+.sensor{
+    background-color: rgba(69, 69, 237, 0.171);
+    padding: 10px 20px;
+    border-radius: 12px;
+    border: 1px solid yellow;
+    color: white;
+}
+.sensor:hover{
+    
+    border: 1px dashed blue;
+}
+.connection{
+    background-color: rgba(228, 228, 125, 0.474);
+    padding: 20px 20px;
+    border-radius: 12px;
+    border: 1px solid rgb(211, 165, 105);
+}
+.weight{
+    background-color: rgba(255, 0, 0, 0.242);
+    padding: 20px 20px;
+    border-radius: 12px;
+    border: 1px solid yellow;
+}
+.battery{
+    background-color: rgba(165, 42, 42, 0.121);
+    padding: 20px 20px ;
+    border-radius: 12px;
+}
+.btn{
+    background-color: burlywood;
+    padding: 20px 20px ;
+    border-radius: 12px;
+}
+.dip{
+    background-color: rgba(107, 107, 29, 0.433);
+    padding: 20px 20px ;
+    border-radius: 12px;
+}
+.polling-rate{
+    /* background-color: rgba(130, 130, 45, 0.286); */
+    padding: 20px 20px ;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 0, 255, 0.368);
+}

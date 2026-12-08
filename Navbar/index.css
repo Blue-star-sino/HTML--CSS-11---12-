@@ -1,0 +1,73 @@
+/* *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+} */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgba(175, 175, 177, 0.612);
+    height: 70px;
+    
+}
+.nav-left{
+    display: flex;
+    justify-content: space-between;
+    gap: 30%;
+}
+.nav-left-left{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-left: 10px;
+}
+.facebook-logo{
+    font-size: 30px;
+    color: #0866ff;
+}
+.search-box{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    background-color: rgb(246, 246, 251);
+    padding: 10px;
+    border-radius: 25px;
+}
+.search-box i{
+    font-size: 15px;
+    color: #606770;
+}
+.search-box input{
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 15px;
+}
+.img{
+    width: 10px;
+    height: 100px;
+    object-fit: cover;
+}
+.nav-activiti{
+    display: flex;
+    gap: 85px;
+    list-style-type: none;
+    justify-content: center;
+    padding-top: 20px;
+}
+.nav-activiti li{
+    font-size: 25px;
+}
+.nav-right-icons{
+    display: flex;
+    gap: 10px;
+    list-style-type: none;
+    padding-right: 20px;
+    padding-top: 10px;
+}
+.nav-right-icons li{
+    font-size: 25px;
+    background-color: pink;
+    padding: 10px;
+    border-radius: 50%;
+}

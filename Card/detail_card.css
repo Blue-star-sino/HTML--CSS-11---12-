@@ -1,0 +1,145 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(159, 159, 148);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    /* background-color: rgb(206, 204, 199); */
+    width: 1200px;
+    /* height: 600px; */
+    display: flex;
+    gap: 50px;
+    margin:50px auto;
+    border-radius: 12px;
+}
+.card-image{
+    width:50%;
+    /* background-color: blue; */
+}
+.card-info{
+    width: 50%;
+    /* background-color:rgb(225, 225, 232); */
+}
+.box-img{
+    width: 100%;
+    height: 450px;
+    overflow: hidden;
+    /* background-color: lightblue ; */
+}
+.box-img img{
+    width: 100%;
+    object-fit: cover;
+    padding: 10px;
+    border-radius: 20px;
+    /* border-bottom-left-radius: 10px; */
+}
+.btn-back{
+    padding: 10px;
+    background-color: pink;
+    border-radius: 10px;
+    border: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+.btn-back:active{
+    background-color: lightblue;
+    transform: translateX(-8px);
+}
+.control-box{
+    width: 100%;
+    height: 180px;
+    display: flex;
+    gap: 10px;
+    padding-top: 10px;
+    padding-left: 10px;
+}
+.chiled-box{
+    width: 160px;
+    height: 100px;
+    overflow: hidden;
+    background-color: red;
+    /* padding-top: 10px; */
+    border-radius: 12px;
+    border: 2px solid rgb(169, 169, 191)169, 169, 191);
+
+}
+.chiled-box img{
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+}
+.chiled-box img:hover{
+    border: 2px dashed rgb(34, 27, 55);
+}
+.card-desc{
+    padding-top: 20px;
+    line-height: 1.5;
+}
+.mini-title{
+    font-size: 15px;
+    margin-top: 20px;
+    font-weight: bold;
+    color: rgb(122, 89, 220);
+}
+.card-desc h2{
+    font-weight: bold;
+    font-size: 40px;
+    color: rgb(89, 73, 76);
+    margin-top: 20px;
+}
+.current-price{
+    font-size: 30px;
+    color:green;
+    font-weight: bold;
+    margin-top: 20px;
+}
+.old-price{
+    font-size: 20px;
+    text-decoration: line-through;
+    color: rgb(48, 46, 44);
+}
+.star{
+    margin-top: 20px;
+    font-size: 20px;
+    color: rgb(237, 237, 9);
+}
+.card-desc h3{
+    font-size: 30px;
+    color: rgb(198, 198, 34);
+}
+.detail{
+    color: rgb(84, 20, 31)
+}
+.card-desc h4{
+    font-size: 30px;
+    color: rgb(20, 19, 19);
+}
+.control-software{
+    padding-top: 10px;
+    padding-right: 10px;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+}
+.advantage{
+    background-color: rgba(148, 240, 138, 0.282);
+    padding: 30px 30px;
+    border-radius: 12px;
+    /* border: 1px solid rgb(78, 64, 66); */
+    /* box-shadow: rgba(0, 0, 0, 1px); */
+}
+.advantage p{
+    color: rgb(25, 25, 26);
+    font-weight: bold;
+
+}
+.advantage:hover{
+    background-color: rgba(145, 145, 255, 0);
+     border: 1px solid rgb(158, 158, 251);
+}
